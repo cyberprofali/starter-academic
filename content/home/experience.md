@@ -22,7 +22,7 @@ experience:
     description: |
       Serve as executive cybersecurity advisor across a portfolio of 15+ client organizations spanning defense, healthcare, financial services, legal services, higher education, and government. Advise CEOs, CFOs, CIOs, senior executives, and private equity stakeholders on governance, enterprise risk, regulatory readiness, security investment, and prioritized multi-phase roadmaps.
 
-  - title: Professor & Program Coordinator (Cybersecurity)
+  - title: Adjunct Professor
     company: Olive-Harvey College
     company_url: https://www.ccc.edu/olive-harvey/home/
     location: Chicago, Illinois
