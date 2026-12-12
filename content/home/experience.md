@@ -14,6 +14,7 @@ show_more_items: 5
 
 experience:
   - title: Virtual Chief Information Security Officer (vCISO)
+    featured: true
     company: Dot Security
     company_url: https://www.dotsecurity.com
     location: Chicago, Illinois
