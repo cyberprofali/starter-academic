@@ -12,6 +12,7 @@ date_format: Jan 2006
 show_more: true
 show_more_items: 5
 
+# Display current appointments first, then completed roles by most recent end date.
 experience:
   - title: Virtual Chief Information Security Officer (vCISO)
     company: Dot Security
@@ -26,10 +27,19 @@ experience:
     company: Olive-Harvey College
     company_url: https://www.ccc.edu/olive-harvey/home/
     location: Chicago, Illinois
-    date_start: '2024-08-01'
+    date_start: '2026-08-01'
     date_end: ''
     description: |
-      Lead applied, industry-aligned cybersecurity curriculum and program coordination. Teach ethical hacking, penetration testing, and cybersecurity fundamentals through hands-on labs, including Hack The Box Academy, while mentoring students toward security careers and strengthening the talent pipeline.
+      Teach ethical hacking, penetration testing, and defensive security. Design hands-on labs and guide students as they build cyber ranges for offensive and defensive practice.
+
+  - title: Professor & Program Coordinator
+    company: Olive-Harvey College
+    company_url: https://www.ccc.edu/olive-harvey/home/
+    location: Chicago, Illinois
+    date_start: '2024-08-01'
+    date_end: '2026-07-31'
+    description: |
+      Led cybersecurity curriculum and workforce development. Worked with faculty and industry partners to align technical training with employer needs and prepare students for cybersecurity careers.
 
   - title: Cybersecurity Consultant
     company: Burwood Group
@@ -38,7 +48,7 @@ experience:
     date_start: '2022-08-08'
     date_end: '2025-12-23'
     description: |
-      Led end-to-end offensive-security and GRC engagements across healthcare, higher education, and financial services, including 25+ security risk assessments annually. Conducted external, internal, and web application penetration tests, then translated findings into executive risk narratives and remediation priorities aligned with NIST CSF, HIPAA, and PCI DSS.
+      Performed 25+ security risk assessments annually for healthcare, higher education, and financial services clients. Led consulting engagements from scoping through executive reporting. Tested networks and web applications, explained the business impact of findings, and helped clients prioritize remediation using NIST CSF, HIPAA, and PCI DSS as applicable.
 
   - title: Adjunct Professor
     company: Illinois Institute of Technology
