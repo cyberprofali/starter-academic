@@ -11,14 +11,14 @@ design:
   columns: '1'
 ---
 
-<p class="snapshot-intro">I bring an uncommon combination of executive cyber-risk judgment, offensive-security depth, applied AI research, and program leadership. The strongest fit is an organization that needs security translated into business decisions—and a leader who can still challenge the technical assumptions underneath them.</p>
+<p class="snapshot-intro">At DOT Security, I help executives decide which cyber risks to address first and build security roadmaps around those decisions. I draw on my experience testing systems and assessing risk in healthcare, higher education, and financial services. At Olive-Harvey College, I teach those skills through hands-on cybersecurity labs.</p>
 
 <div class="snapshot-rolebar" aria-label="Executive role alignment">
   <span>ROLE ALIGNMENT</span>
+  <strong>vCISO / Strategic Advisory</strong>
+  <strong>Cyber Risk & GRC Leadership</strong>
   <strong>CISO / Deputy CISO</strong>
   <strong>VP / Head of Security</strong>
-  <strong>Cyber Risk & GRC Leadership</strong>
-  <strong>vCISO / Strategic Advisory</strong>
 </div>
 
 <div class="executive-proof-strip" aria-label="Verified leadership evidence">
