@@ -8,12 +8,7 @@
 
   {{ if $page.Params.experience }}
   {{ $exp_len := len $page.Params.experience }}
-  {{ $byDate := sort $page.Params.experience ".date_start" "desc" }}
-  {{ $roles := where $byDate "featured" true }}
-  {{ range $role := $byDate }}
-    {{ if not $role.featured }}{{ $roles = $roles | append $role }}{{ end }}
-  {{ end }}
-  {{ range $idx, $key := $roles }}
+  {{ range $idx, $key := $page.Params.experience }}
   <div class="row experience">
     <!-- Timeline -->
     <div class="col-auto text-center flex-column d-none d-sm-flex">

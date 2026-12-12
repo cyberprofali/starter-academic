@@ -12,9 +12,9 @@ date_format: Jan 2006
 show_more: true
 show_more_items: 5
 
+# Display current appointments first, then completed roles by most recent end date.
 experience:
   - title: Virtual Chief Information Security Officer (vCISO)
-    featured: true
     company: Dot Security
     company_url: https://www.dotsecurity.com
     location: Chicago, Illinois
@@ -48,7 +48,7 @@ experience:
     date_start: '2022-08-08'
     date_end: '2025-12-23'
     description: |
-      Led end-to-end offensive-security and GRC engagements across healthcare, higher education, and financial services, including 25+ security risk assessments annually. Conducted external, internal, and web application penetration tests, then translated findings into executive risk narratives and remediation priorities aligned with NIST CSF, HIPAA, and PCI DSS.
+      Performed 25+ security risk assessments annually for healthcare, higher education, and financial services clients. Led consulting engagements from scoping through executive reporting. Tested networks and web applications, explained the business impact of findings, and helped clients prioritize remediation using NIST CSF, HIPAA, and PCI DSS as applicable.
 
   - title: Adjunct Professor
     company: Illinois Institute of Technology
