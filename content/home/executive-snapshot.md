@@ -47,7 +47,7 @@ design:
   <article class="snapshot-card">
     <span class="snapshot-id">04 / TALENT MULTIPLIER</span>
     <h2>Programs people can operate</h2>
-    <p>Lead cybersecurity curriculum and program coordination while mentoring practitioners through applied ethical-hacking and security labs.</p>
+    <p>Led cybersecurity curriculum and workforce development at Olive-Harvey College. Now teach ethical hacking and guide student cyber range projects as an adjunct professor.</p>
   </article>
 </div>
 

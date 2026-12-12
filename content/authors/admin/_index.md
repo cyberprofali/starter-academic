@@ -30,7 +30,7 @@ education:
   - course: Doctor of Philosophy in Computer Science
     institution: Capitol Technology University
     year: 2025
-  - course: Master of Applied Science in Computer Science
+  - course: Master of Science in Computer Science
     institution: Illinois Institute of Technology
     year: 2022
   - course: Master of Science in Applied Cybersecurity and Digital Forensics
